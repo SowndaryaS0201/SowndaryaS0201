@@ -1,103 +1,106 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:36BCF7,50:A78BFA,100:FF8AD8&height=260&section=header&text=Sowndarya%20S&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=%E2%9C%A8%20DevOps%20%E2%80%A2%20Open%20Source%20%E2%80%A2%20Java%20%E2%80%A2%20Python%20%E2%9C%A8&descAlignY=62&descSize=20" width="100%"/>
+<img src="assets/banner.svg" alt="Sowndarya S - DevOps, Open Source, Java, Python" width="100%"/>
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="38" />
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f984/512.gif" width="38" />
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="38" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&repeat=true&width=700&height=45&lines=Open+source+contributor+in+the+making+%F0%9F%8C%B1;Learning+DevOps%2C+CI%2FCD+and+automation+%E2%9A%99%EF%B8%8F;I+love+code+and+unicorns+%F0%9F%A6%84;Making+my+first+PRs+and+loving+it+%F0%9F%92%9C" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3500&pause=1000&color=3F7F1F&center=true&vCenter=true&repeat=true&width=820&height=45&lines=Crafting+open+source%2C+one+block+at+a+time;Learning+DevOps%2C+CI%2FCD+and+automation;I+love+code+and+unicorns;Making+my+first+PRs+and+loving+it" alt="Typing animation" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Open%20to-Collaboration-36BCF7?style=for-the-badge&logo=handshake&logoColor=white" />
-<img src="https://img.shields.io/badge/Focus-DevOps-FF8AD8?style=for-the-badge&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Class%20of-2026-A78BFA?style=for-the-badge&logo=graduation-cap&logoColor=white" />
+<img src="https://img.shields.io/badge/Open%20to-Collaboration-5D9B3A?style=for-the-badge&labelColor=3B3B3B" />
+<img src="https://img.shields.io/badge/Focus-DevOps-8B5A2B?style=for-the-badge&labelColor=3B3B3B" />
+<img src="https://img.shields.io/badge/Class%20of-2026-2EAFA3?style=for-the-badge&labelColor=3B3B3B" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/github/followers/SowndaryaS0201?style=social" />
-<img src="https://komarev.com/ghpvc/?username=SowndaryaS0201&label=Profile%20views&color=ff8ad8&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=SowndaryaS0201&label=Players%20visited&color=5D9B3A&style=flat" />
 
 <br/><br/>
 
-[🌸 About](#-about-me) &nbsp;•&nbsp; [🛠️ Tech Stack](#%EF%B8%8F-tech-stack) &nbsp;•&nbsp; [🌍 Open Source](#-open-source-journey) &nbsp;•&nbsp; [🗺️ Roadmap](#%EF%B8%8F-roadmap) &nbsp;•&nbsp; [📊 Stats](#-github-stats) &nbsp;•&nbsp; [📫 Connect](#-connect-with-me)
+[🧑 Profile](#-player-profile) &nbsp;•&nbsp; [🎒 Inventory](#-inventory) &nbsp;•&nbsp; [🌍 Quests](#-open-source-quests) &nbsp;•&nbsp; [📜 Quest log](#-quest-log) &nbsp;•&nbsp; [📊 Stats](#-game-stats) &nbsp;•&nbsp; [📫 Connect](#-connect-with-me)
+
+<img src="assets/divider.svg" width="100%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,50:A78BFA,100:FF8AD8&height=3" width="100%"/>
-
-## 🌸 About me
+## 🧑 Player profile
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td valign="middle">
 
-```yaml
-name: Sowndarya S
-education: B.Tech in Information Technology (2026)
-college: Sri Venkateswara College of Engineering
-interned_at: Virtusa  # built a Java-based stack project
-learning: [Docker, Jenkins, Linux, Cloud]
-currently_into: DevOps + Open Source
-fun_fact: Unicorn enthusiast 🦄
+```text
+=========== PLAYER PROFILE ===========
+ Name ........ Sowndarya S
+ Class ....... B.Tech Information Technology '26
+ Academy ..... Sri Venkateswara College of Engineering
+ Past quest .. Project intern at Virtusa
+               (built a Java-based stack project)
+ Learning .... Docker | Jenkins | Linux | Cloud
+ Guild ....... Open to collaboration
+ Pet ......... Unicorn 🦄
+======================================
 ```
 
 </td>
-<td width="40%" valign="top">
+<td align="center" valign="middle" width="190">
 
-- 🎓 &nbsp;**B.Tech IT**, class of 2026
-- 💼 &nbsp;Former project intern at **Virtusa**
-- 🌱 &nbsp;Learning **Docker, Jenkins, Linux & cloud**
-- 🤝 &nbsp;Always happy to **collaborate on open source**
-- 💜 &nbsp;Powered by code, coffee and unicorns
+<img src="assets/creeper.svg" width="150" alt="Creeper" />
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,50:A78BFA,100:FF8AD8&height=3" width="100%"/>
+<div align="center"><img src="assets/divider.svg" width="100%"/></div>
 
-## 🛠️ Tech stack
+## 🎒 Inventory
 
 <div align="center">
 
-**Languages**<br/>
+**⚔️ Hotbar: languages**<br/>
 <img src="https://skillicons.dev/icons?i=java,python,bash,nodejs&theme=light" />
 
-<br/>
+<br/><br/>
 
-**DevOps & Tools**<br/>
+**🧰 Backpack: DevOps tools**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,docker,maven,linux&theme=light" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Java-36BCF7?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-A78BFA?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-FF8AD8?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Jenkins-36BCF7?style=flat-square&logo=jenkins&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-A78BFA?style=flat-square&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FF8AD8?style=flat-square&logo=linux&logoColor=white" />
-<img src="https://img.shields.io/badge/Maven-36BCF7?style=flat-square&logo=apachemaven&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-5D9B3A?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-8B5A2B?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2EAFA3?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Jenkins-5D9B3A?style=flat-square&logo=jenkins&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-8B5A2B?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-2EAFA3?style=flat-square&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/Maven-5D9B3A?style=flat-square&logo=apachemaven&logoColor=white" />
+
+<br/><br/>
+
+<img src="assets/divider.svg" width="100%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,50:A78BFA,100:FF8AD8&height=3" width="100%"/>
+## 🌍 Open source quests
 
-## 🌍 Open source journey
+<div align="center">
+
+<img src="assets/achievement.svg" width="440" alt="Advancement Made: Practised my first Pull Requests" />
+
+</div>
 
 <table>
 <tr>
 <td align="center" width="50%">
 
-### 📘 [Welcome-to-Open-Source](https://github.com/SowndaryaS0201/Welcome-to-Open-Source)
+### ⛏️ [Welcome-to-Open-Source](https://github.com/SowndaryaS0201/Welcome-to-Open-Source)
 
-Where I practised my **first pull requests** and learned the contribution workflow.
+Training grounds where I practised my **first pull requests** and learned the contribution workflow.
 
 </td>
 <td align="center" width="50%">
 
-### 🤖 [openclaw](https://github.com/SowndaryaS0201/openclaw)
+### 🗡️ [openclaw](https://github.com/SowndaryaS0201/openclaw)
 
 Forked to **explore and learn** from an open source AI agent project.
 
@@ -105,7 +108,7 @@ Forked to **explore and learn** from an open source AI agent project.
 </tr>
 </table>
 
-### ✨ How I contribute
+### 🔨 How I craft a contribution
 
 ```mermaid
 flowchart LR
@@ -114,60 +117,59 @@ flowchart LR
     C --> D([📝 Commit changes])
     D --> E([⬆️ Push to fork])
     E --> F([🔀 Open Pull Request])
-    F --> G([🎉 Review and merge])
+    F --> G([💎 Review and merge])
 
-    style A fill:#36BCF7,stroke:#36BCF7,color:#fff
-    style B fill:#5FA8F5,stroke:#5FA8F5,color:#fff
-    style C fill:#8C98F8,stroke:#8C98F8,color:#fff
-    style D fill:#A78BFA,stroke:#A78BFA,color:#fff
-    style E fill:#C58BEB,stroke:#C58BEB,color:#fff
-    style F fill:#E88BDD,stroke:#E88BDD,color:#fff
-    style G fill:#FF8AD8,stroke:#FF8AD8,color:#fff
+    classDef grass fill:#7CBD42,stroke:#3F7F1F,color:#1b1b1b,stroke-width:2px;
+    classDef dirt fill:#C99A5B,stroke:#6B4423,color:#1b1b1b,stroke-width:2px;
+    classDef gold fill:#FFE14D,stroke:#B8860B,color:#1b1b1b,stroke-width:2px;
+    classDef diamond fill:#6FE3D8,stroke:#1E9488,color:#1b1b1b,stroke-width:2px;
+    class A,B grass;
+    class C,D dirt;
+    class E,F gold;
+    class G diamond;
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,50:A78BFA,100:FF8AD8&height=3" width="100%"/>
+<div align="center"><img src="assets/divider.svg" width="100%"/></div>
 
-## 🗺️ Roadmap
+## 📜 Quest log
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Progress-2%20of%206%20done-A78BFA?style=for-the-badge" />
+<img src="assets/xpbar.svg" width="600" alt="Quest log: 2 of 6 completed" />
 
 </div>
 
-| Status | Goal |
-|:------:|------|
+| Status | Quest |
+|:------:|-------|
 | ✅ | Learn the Git and GitHub workflow |
 | ✅ | Practise first pull requests |
-| 🔨 | Build a CI/CD pipeline with Jenkins |
-| 🔨 | Containerise a Java app with Docker |
-| 🌱 | Automate a workflow with GitHub Actions |
-| 🌟 | Make my first merged contribution to a real project |
+| ⬜ | Build a CI/CD pipeline with Jenkins |
+| ⬜ | Containerise a Java app with Docker |
+| ⬜ | Automate a workflow with GitHub Actions |
+| 💎 | Make my first merged contribution to a real project |
 
-<sub>✅ done &nbsp;•&nbsp; 🔨 in progress &nbsp;•&nbsp; 🌱 up next &nbsp;•&nbsp; 🌟 dream goal</sub>
+<sub>✅ quest complete &nbsp;•&nbsp; ⬜ to do &nbsp;•&nbsp; 💎 diamond goal</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,50:A78BFA,100:FF8AD8&height=3" width="100%"/>
+<div align="center"><img src="assets/divider.svg" width="100%"/></div>
 
-## 📊 GitHub stats
+## 📊 Game stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SowndaryaS0201&show_icons=true&hide_border=true&bg_color=0d1117&title_color=36BCF7&icon_color=FF8AD8&text_color=ffffff&ring_color=A78BFA&border_radius=16" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowndaryaS0201&layout=compact&hide_border=true&bg_color=0d1117&title_color=36BCF7&text_color=ffffff&border_radius=16" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SowndaryaS0201&show_icons=true&bg_color=F3E9D2&title_color=3F7F1F&icon_color=8B5A2B&text_color=3B3B3B&border_color=8B5A2B&border_radius=0" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowndaryaS0201&layout=compact&bg_color=F3E9D2&title_color=3F7F1F&text_color=3B3B3B&border_color=8B5A2B&border_radius=0" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=SowndaryaS0201&hide_border=true&background=0d1117&ring=FF8AD8&fire=A78BFA&currStreakLabel=36BCF7&currStreakNum=ffffff&sideLabels=ffffff&sideNums=ffffff&dates=A78BFA&border_radius=16" />
+<img src="https://streak-stats.demolab.com?user=SowndaryaS0201&background=F3E9D2&ring=5D9B3A&fire=E03C31&currStreakLabel=3F7F1F&currStreakNum=3B3B3B&sideLabels=3B3B3B&sideNums=3B3B3B&dates=6B4423&border=8B5A2B&stroke=8B5A2B&border_radius=0" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SowndaryaS0201&bg_color=0d1117&color=36BCF7&line=FF8AD8&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SowndaryaS0201&bg_color=F3E9D2&color=3F7F1F&line=5D9B3A&point=3B3B3B&area=true&area_color=7CBD42&title_color=3F7F1F&hide_border=true" width="100%" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=SowndaryaS0201&theme=onedark&no-frame=true&row=1&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=SowndaryaS0201&theme=flat&no-frame=true&row=1&column=7" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,50:A78BFA,100:FF8AD8&height=3" width="100%"/>
 
 ## 🐍 Contribution snake
 
@@ -178,7 +180,7 @@ flowchart LR
 </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:36BCF7,50:A78BFA,100:FF8AD8&height=3" width="100%"/>
+<div align="center"><img src="assets/divider.svg" width="100%"/></div>
 
 ## 📫 Connect with me
 
@@ -186,16 +188,12 @@ flowchart LR
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-A78BFA?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SowndaryaS0201)
+[![GitHub](https://img.shields.io/badge/GitHub-3B3B3B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SowndaryaS0201)
 
-<br/>
+<br/><br/>
 
-> 💜 *"Every expert was once a beginner, and every merged PR started as a first commit."*
+💾 *Game saved. Thanks for stopping by!* <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f984/512.gif" width="28" />
 
-<br/>
-
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="30" /> *Thanks for stopping by!* <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f984/512.gif" width="30" />
+<img src="assets/divider.svg" width="100%"/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8AD8,50:A78BFA,100:36BCF7&height=140&section=footer&animation=twinkling" width="100%"/>

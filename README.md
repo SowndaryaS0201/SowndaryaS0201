@@ -78,10 +78,7 @@ timeline
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SowndaryaS0201&show_icons=true&hide_border=true&bg_color=0F0C29&title_color=00F5D4&text_color=ffffff&icon_color=7B2FF7" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowndaryaS0201&layout=compact&hide_border=true&bg_color=0F0C29&title_color=00F5D4&text_color=ffffff" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SowndaryaS0201&bg_color=0F0C29&color=00F5D4&line=7B2FF7&point=ffffff&area=true&hide_border=true" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SowndaryaS0201/SowndaryaS0201/output/github-contribution-grid-snake-dark.svg">

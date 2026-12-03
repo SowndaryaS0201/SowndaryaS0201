@@ -65,7 +65,7 @@ timeline
     2025 : Built Feel Tamil
     2026 : Backend Intern at Virtusa
          : Graduated
-         : Joined Mage Data
+         : Working as Devops Engineer
 ```
 
 **Next up**
